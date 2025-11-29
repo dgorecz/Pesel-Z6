@@ -1,0 +1,15 @@
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\obj\Debug\net8.0\Pesel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\obj\Debug\net8.0\Pesel.AssemblyInfoInputs.cache
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\obj\Debug\net8.0\Pesel.AssemblyInfo.cs
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\obj\Debug\net8.0\Pesel.csproj.CoreCompileInputs.cache
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\obj\Debug\net8.0\Pesel.sourcelink.json
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\bin\Debug\net8.0\Pesel.exe
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\bin\Debug\net8.0\Pesel.deps.json
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\bin\Debug\net8.0\Pesel.runtimeconfig.json
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\bin\Debug\net8.0\Pesel.dll
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\bin\Debug\net8.0\Pesel.pdb
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\obj\Debug\net8.0\Pesel.dll
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\obj\Debug\net8.0\refint\Pesel.dll
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\obj\Debug\net8.0\Pesel.pdb
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\obj\Debug\net8.0\Pesel.genruntimeconfig.cache
+C:\Users\Hanna\Documents\GitHub\Pesel-Z6\Pesel\Pesel\obj\Debug\net8.0\ref\Pesel.dll

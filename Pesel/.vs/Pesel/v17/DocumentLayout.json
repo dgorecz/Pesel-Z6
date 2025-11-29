@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Hanna\\Documents\\GitHub\\Pesel-Z6\\Pesel\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D62F112E-1205-4FF3-B712-7B29A7B6F27A}|Pesel\\Pesel.csproj|c:\\users\\hanna\\documents\\github\\pesel-z6\\pesel\\pesel\\models\\wzorzec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D62F112E-1205-4FF3-B712-7B29A7B6F27A}|Pesel\\Pesel.csproj|solutionrelative:pesel\\models\\wzorzec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D62F112E-1205-4FF3-B712-7B29A7B6F27A}|Pesel\\Pesel.csproj|c:\\users\\hanna\\documents\\github\\pesel-z6\\pesel\\pesel\\models\\pesel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D62F112E-1205-4FF3-B712-7B29A7B6F27A}|Pesel\\Pesel.csproj|solutionrelative:pesel\\models\\pesel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D62F112E-1205-4FF3-B712-7B29A7B6F27A}|Pesel\\Pesel.csproj|c:\\users\\hanna\\documents\\github\\pesel-z6\\pesel\\pesel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D62F112E-1205-4FF3-B712-7B29A7B6F27A}|Pesel\\Pesel.csproj|solutionrelative:pesel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D62F112E-1205-4FF3-B712-7B29A7B6F27A}|Pesel\\Pesel.csproj|c:\\users\\hanna\\documents\\github\\pesel-z6\\pesel\\pesel\\models\\wzorzec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D62F112E-1205-4FF3-B712-7B29A7B6F27A}|Pesel\\Pesel.csproj|solutionrelative:pesel\\models\\wzorzec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,40 +27,40 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hanna\\Documents\\GitHub\\Pesel-Z6\\Pesel\\Pesel\\Program.cs",
+              "RelativeDocumentMoniker": "Pesel\\Program.cs",
+              "ToolTip": "C:\\Users\\Hanna\\Documents\\GitHub\\Pesel-Z6\\Pesel\\Pesel\\Program.cs",
+              "RelativeToolTip": "Pesel\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T16:36:32.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Pesel.cs",
               "DocumentMoniker": "C:\\Users\\Hanna\\Documents\\GitHub\\Pesel-Z6\\Pesel\\Pesel\\Models\\Pesel.cs",
               "RelativeDocumentMoniker": "Pesel\\Models\\Pesel.cs",
               "ToolTip": "C:\\Users\\Hanna\\Documents\\GitHub\\Pesel-Z6\\Pesel\\Pesel\\Models\\Pesel.cs",
               "RelativeToolTip": "Pesel\\Models\\Pesel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAAmwDsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-29T16:37:56.792Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Wzorzec.cs",
               "DocumentMoniker": "C:\\Users\\Hanna\\Documents\\GitHub\\Pesel-Z6\\Pesel\\Pesel\\Models\\Wzorzec.cs",
               "RelativeDocumentMoniker": "Pesel\\Models\\Wzorzec.cs",
               "ToolTip": "C:\\Users\\Hanna\\Documents\\GitHub\\Pesel-Z6\\Pesel\\Pesel\\Models\\Wzorzec.cs",
               "RelativeToolTip": "Pesel\\Models\\Wzorzec.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwCoAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-29T16:37:15.559Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Hanna\\Documents\\GitHub\\Pesel-Z6\\Pesel\\Pesel\\Program.cs",
-              "RelativeDocumentMoniker": "Pesel\\Program.cs",
-              "ToolTip": "C:\\Users\\Hanna\\Documents\\GitHub\\Pesel-Z6\\Pesel\\Pesel\\Program.cs",
-              "RelativeToolTip": "Pesel\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-29T16:36:32.39Z",
               "EditorCaption": ""
             }
           ]

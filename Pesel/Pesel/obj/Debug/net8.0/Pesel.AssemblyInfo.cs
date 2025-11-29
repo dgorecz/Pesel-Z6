@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Pesel")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fb027e912b7676419a91076300864a0b8a7d0970")]
 [assembly: System.Reflection.AssemblyProductAttribute("Pesel")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Pesel")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
